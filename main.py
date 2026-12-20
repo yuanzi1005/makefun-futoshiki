@@ -1,5 +1,6 @@
 # Futoshiki Blitz: bitmask backtracking with MRV + inequality bounds.
 # Reads /input/<id>.in -> /output/<id>.out, or stdin -> stdout.
+# Candidate masks are pruned by row/col usage and inequality chains.
 import os
 import sys
 sys.setrecursionlimit(10000)
